@@ -1,11 +1,4 @@
 
-# My Photo Gallery
-
-<p align="center">
-  <img src="photo1.jpg" width="30%" />
-  <img src="photo2.jpg" width="30%" />
-  <img src="photo3.jpg" width="30%" />
-</p>
 
 #  <h1><b>ABISHEK MAHATO </b></h1>
 
